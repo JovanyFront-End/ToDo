@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Indie+Flower&display=swap');
+
+.indie-flower-regular {
+  font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+body {
+    background: url(bench-accounting-nvzvOPQW0gc-unsplash.jpg); 
+    background-position: center;
+    background-size: cover;
+    background-repeat: repeat-x;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #1f2937;
+}
+
+header{
+    position: fixed;
+    top: 10px;
+    left: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+.logo a{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    font-size: 30px;
+    color: black;
+    font-weight: 900;
+}
+
+.logo a span{
+    color: darkgreen;
+}
+
+.todo-container {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    max-width: 410px;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+#taskInput {
+    flex: 1;
+    background: transparent;
+    padding: 12px 16px;
+    border-radius: 28px;
+    border-style: none;
+    font-size: 1.3rem;
+    font-weight: 800;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+#taskInput:focus {
+    border: 1px solid #1f2937;
+}
+
+#addButton {
+    padding: 0 20px;
+    color: #1f2937;
+    border: 2px solid #1f2937;
+    border-radius: 18px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    transform: translateY(-5px);
+    box-shadow: 5px 5px #1f2937;
+    transition: 0.1s ease-out;
+}
+
+#addButton:active{
+    box-shadow: none;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: all 0.2s ease;
+}
+
+li:hover {
+    background-color: #dbdbdb79;
+}
+
+li.completed .task-text {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    cursor: pointer;
+}
+
+.task-text {
+    font-size: 1.3rem;
+    word-break: break-word;
+}
+
+.checkbox {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 2px solid #1f2937;
+    border-radius: 6px;
+    box-shadow: 3px 3px #1f2937;
+    transition: 0.1s ease-out;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.checkbox:active {
+    box-shadow: none;
+    transform: translate(3px, 3px);
+}
+
+.checkbox:checked {
+    box-shadow: none;
+    transform: translate(3px, 3px);
+}
+
+.checkbox:checked::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #1f2937;
+    font-size: 18px;
+    font-weight: 800;
+    font-family: sans-serif; 
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #ef4444; 
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+    background-color: #fee2e2;
+}
+
+@media ( max-width:768px){
+    .logo a{
+        font-size: 20px;
+    }
+    h2{
+        font-size: 1rem;
+    }
+    #taskInput{
+        font-size: 1rem;
+        padding: 10px 12px;
+    }
+    #addButton{
+        padding: 0 10px;
+        font-size: 0.8rem;
+    }
+}
